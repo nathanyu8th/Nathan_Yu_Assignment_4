@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Voxel World</title>
+  </head>
+
+  <body onload="main()">
+    
+
+
+    <canvas id="webgl" width='450' height='450' tabindex="0">
+      Please use a browser that supports 'canvas'
+    </canvas><br>
+
+    <span id="numdot" style="display:inline-block; width:220px; text-align: left;">XXX</span><br><br>
+    <button id="showText" onclick="displayOptions()"> Configure </button>
+
+
+
+      <p>
+         Use WASD to move. Use your mouse, Q, & E to turn. Use left click to place block and right click to remove. Click keys 1–6 to change block type..
+      </p>
+
+      <strong>Blocks:</strong>
+      <p>
+        1: Lucky Block<br>
+        2: Grass Block<br>
+        3: Dirt Block<br>
+        4: Stone Block<br>
+        5: Wooden Plank<br>
+        6: Pumpkin<br>
+      </p>
+    </div>
+
+
+    <div id="options" style="display: none;">
+    <p>
+       <label style="display: inline-block; width: 50px">Render Distance</label>
+      <input
+        type="range"
+        min="1"
+        max="3"
+        value="2"
+        class="slider"
+        id="render"
+      /><br><br>
+      <p>Point Light: </p><br>
+      <label style="display: inline-block; width: 60px">Light X</label>
+      <input
+        type="range"
+        min="0"
+        max="500"
+        value="160"
+        class="slider"
+        id="lightx"
+      />
+      <label style="display: inline-block; width: 60px">Light Y</label>
+      <input
+        type="range"
+        min="0"
+        max="500"
+        value="60"
+        class="slider"
+        id="lighty"
+      />
+      <label style="display: inline-block; width: 60px">Light Z</label>
+      <input
+        type="range"
+        min="0"
+        max="500"
+        value="220"
+        class="slider"
+        id="lightz"
+      /><br>
+      <label style="display: inline-block; width: 60px">Red</label>
+      <input
+        type="range"
+        min="0"
+        max="255"
+        value="255"
+        class="slider"
+        id="pointR"
+      />
+      <label style="display: inline-block; width: 60px">Green</label>
+      <input
+        type="range"
+        min="0"
+        max="255"
+        value="0"
+        class="slider"
+        id="pointG"
+      />
+      <label style="display: inline-block; width: 60px">Blue</label>
+      <input
+        type="range"
+        min="0"
+        max="255"
+        value="0"
+        class="slider"
+        id="pointB"
+      />
+      <br><br>
+      <p>Spot Light: </p><br>
+      <label style="display: inline-block; width: 60px">Light X</label>
+      <input
+        type="range"
+        min="0"
+        max="500"
+        value="180"
+        class="slider"
+        id="spotx"
+      />
+      <label style="display: inline-block; width: 60px">Light Y</label>
+      <input
+        type="range"
+        min="0"
+        max="500"
+        value="60"
+        class="slider"
+        id="spoty"
+      />
+      <label style="display: inline-block; width: 60px">Light Z</label>
+      <input
+        type="range"
+        min="0"
+        max="500"
+        value="220"
+        class="slider"
+        id="spotz"
+      /><br>
+      <label style="display: inline-block; width: 60px">Red</label>
+      <input
+        type="range"
+        min="0"
+        max="255"
+        value="0"
+        class="slider"
+        id="spotR"
+      />
+      <label style="display: inline-block; width: 60px">Green</label>
+      <input
+        type="range"
+        min="0"
+        max="255"
+        value="0"
+        class="slider"
+        id="spotG"
+      />
+      <label style="display: inline-block; width: 60px">Blue</label>
+      <input
+        type="range"
+        min="0"
+        max="255"
+        value="255"
+        class="slider"
+        id="spotB"
+      /><br>
+      <label style="display: inline-block; width: 60px">Rotate</label>
+      <input
+        type="range"
+        min="-180"
+        max="180"
+        value="0"
+        class="slider"
+        id="spotRotate"
+      />
+      <br><br>
+      <button type="button" id="normalon">Normals On</button>
+      <button type="button" id="normaloff">Normals Off</button>
+      <br><br>
+      <button type="button" id="animationon">Animation On</button>
+      <button type="button" id="animationoff">Animation Off</button>
+      <br><br>
+      <button type="button" id="lighton">Lighting On</button>
+      <button type="button" id="lightoff">Lighting Off</button>
+    </p>
+
+
+
+   
+  </div>
+    
+
+    <script src="lib/webgl-utils.js"></script>
+    <script src="lib/webgl-debug.js"></script>
+    <script src="lib/cuon-utils.js"></script>
+    <script src="lib/cuon-matrix.js"></script>
+    <script src="Cube.js"></script>
+    <script src="Sphere.js"></script>
+    <script src="Chunk.js"></script>
+    <script src="Block.js"></script>
+    <script src="Camera.js"></script>
+    <script src="asgn4.js"></script>
+  </div>
+  </body>
+</html>
